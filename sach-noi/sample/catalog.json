@@ -6,7 +6,8 @@
   "phat-giao-tran-trong-kim",
   "lao-hac",
   "hai-dua-tre",
-  "chi-pheo"
+  "chi-pheo",
+  "truyen-kieu"
  ],
  "categories": [
   {
@@ -307,6 +308,102 @@
    ]
   },
   {
+   "id": "doi-mat",
+   "title": "Đôi mắt",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn viết thời kháng chiến: cuộc gặp giữa nhà văn Hoàng và người bạn cũ Độ cho thấy hai cách nhìn khác nhau về người nông dân.",
+   "language": "vi",
+   "year": 1948,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/%C4%90%C3%B4i_m%E1%BA%AFt_(Nam_Cao)",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/doi-mat-1.mp3",
+     "durationSec": 631.1,
+     "sizeBytes": 3786861,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/doi-mat-2.mp3",
+     "durationSec": 593.1,
+     "sizeBytes": 3558621,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Phần 3",
+     "audioUrl": "audio/doi-mat-3.mp3",
+     "durationSec": 585.8,
+     "sizeBytes": 3515277,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "di-hao",
+   "title": "Dì Hảo",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn về cuộc đời lam lũ, nhẫn nhục của dì Hảo, người con nuôi của bà người kể chuyện ở làng Vũ Đại.",
+   "language": "vi",
+   "year": 1941,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/D%C3%AC_H%E1%BA%A3o",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/di-hao-1.mp3",
+     "durationSec": 518.2,
+     "sizeBytes": 3109485,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/di-hao-2.mp3",
+     "durationSec": 574.4,
+     "sizeBytes": 3446589,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
    "id": "hai-dua-tre",
    "title": "Hai đứa trẻ",
    "author": {
@@ -458,6 +555,57 @@
    ]
   },
   {
+   "id": "co-hang-xen",
+   "title": "Cô hàng xén",
+   "author": {
+    "name": "Thạch Lam",
+    "birthYear": 1910,
+    "deathYear": 1942
+   },
+   "description": "Truyện ngắn về cô Tâm, cô hàng xén tảo tần gánh vác cả gia đình bằng gánh hàng nhỏ.",
+   "language": "vi",
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/C%C3%B4_h%C3%A0ng_x%C3%A9n",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/co-hang-xen-1.mp3",
+     "durationSec": 562.6,
+     "sizeBytes": 3375885,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/co-hang-xen-2.mp3",
+     "durationSec": 576.2,
+     "sizeBytes": 3457533,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Phần 3",
+     "audioUrl": "audio/co-hang-xen-3.mp3",
+     "durationSec": 524.4,
+     "sizeBytes": 3146781,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
    "id": "song-chet-mac-bay",
    "title": "Sống chết mặc bay",
    "author": {
@@ -489,6 +637,254 @@
      "audioUrl": "audio/song-chet-mac-bay-1.mp3",
      "durationSec": 480.6,
      "sizeBytes": 2883693,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "cau-chuyen-mot-toi-cua-nguoi-tan-hon",
+   "title": "Câu chuyện một tối của người tân hôn",
+   "author": {
+    "name": "Nguyễn Bá Học",
+    "birthYear": 1857,
+    "deathYear": 1921
+   },
+   "description": "Truyện ngắn năm 1921: trong đêm tân hôn, người chồng thắc mắc vì sao vợ cứ giấu một bàn tay, và nàng kể lại quãng đời đã qua của mình.",
+   "language": "vi",
+   "year": 1921,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nguyễn Bá Học mất năm 1921; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/C%C3%A2u_chuy%E1%BB%87n_m%E1%BB%99t_t%E1%BB%91i_c%E1%BB%A7a_ng%C6%B0%E1%BB%9Di_t%C3%A2n_h%C3%B4n",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/cau-chuyen-mot-toi-cua-nguoi-tan-hon-1.mp3",
+     "durationSec": 687.9,
+     "sizeBytes": 4127853,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "hau-troi",
+   "title": "Hầu Trời",
+   "author": {
+    "name": "Tản Đà",
+    "birthYear": 1889,
+    "deathYear": 1939
+   },
+   "description": "Bài thơ kể chuyện thi sĩ được lên thiên đình đọc văn cho Trời nghe, một tác phẩm tiêu biểu của Tản Đà.",
+   "language": "vi",
+   "year": 1921,
+   "categories": [
+    "tho",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Tản Đà mất năm 1939; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/H%E1%BA%A7u_tr%E1%BB%9Di",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/hau-troi-1.mp3",
+     "durationSec": 350.2,
+     "sizeBytes": 2101485,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "anh-phai-song",
+   "title": "Anh phải sống",
+   "author": {
+    "name": "Khái Hưng",
+    "birthYear": 1896,
+    "deathYear": 1947
+   },
+   "description": "Truyện ngắn về vợ chồng bác phó nề Thức liều mình vớt củi trên sông Nhị Hà mùa nước lũ để có cái ăn cho con.",
+   "language": "vi",
+   "year": 1934,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Khái Hưng mất năm 1947; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Anh_ph%E1%BA%A3i_s%E1%BB%91ng/Anh_ph%E1%BA%A3i_s%E1%BB%91ng",
+    "checkedAt": "2027-01-01",
+    "notes": "Truyện đầu tiên trong tập Anh phải sống (Khái Hưng và Nhất Linh); mục lục của bản in ghi truyện này của Khái Hưng. Bản quét trên Wikisource là bản Phượng Giang 1958."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/anh-phai-song-1.mp3",
+     "durationSec": 641.9,
+     "sizeBytes": 3851373,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "truyen-kieu",
+   "title": "Truyện Kiều",
+   "author": {
+    "name": "Nguyễn Du",
+    "birthYear": 1766,
+    "deathYear": 1820
+   },
+   "description": "Truyện thơ lục bát về cuộc đời chìm nổi của Thúy Kiều. Đọc theo bản quốc ngữ Kim Vân Kiều truyện của Trương Vĩnh Ký (in năm 1911), giữ cách viết cũ của bản in.",
+   "language": "vi",
+   "categories": [
+    "tho",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nguyễn Du mất năm 1820; người phiên âm quốc ngữ Trương Vĩnh Ký mất năm 1898; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_(b%E1%BA%A3n_Tr%C6%B0%C6%A1ng_V%C4%A9nh_K%C3%BD_1911)/Kim,_V%C3%A2n,_Ki%E1%BB%81u_truy%E1%BB%87n",
+    "translator": {
+     "name": "Trương Vĩnh Ký",
+     "birthYear": 1837,
+     "deathYear": 1898
+    },
+    "checkedAt": "2027-01-01",
+    "notes": "Bản phiên âm quốc ngữ của Trương Vĩnh Ký (mất 1898), bản in 1911; Wikisource chuyển tự từ bản quét 'Kim Van Kieu truyen Truong Vinh Ky.pdf' tr. 14–200, 186 trang Đã hiệu đính, 1 trang Đã phê chuẩn. Giữ các dòng tiêu đề đoạn bằng văn xuôi của Trương Vĩnh Ký; bỏ chú thích chân trang và chú thích tranh."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/truyen-kieu-1.mp3",
+     "durationSec": 800.4,
+     "sizeBytes": 4802925,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/truyen-kieu-2.mp3",
+     "durationSec": 779.2,
+     "sizeBytes": 4675629,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Phần 3",
+     "audioUrl": "audio/truyen-kieu-3.mp3",
+     "durationSec": 789.6,
+     "sizeBytes": 4737693,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-4",
+     "title": "Phần 4",
+     "audioUrl": "audio/truyen-kieu-4.mp3",
+     "durationSec": 776.3,
+     "sizeBytes": 4657917,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-5",
+     "title": "Phần 5",
+     "audioUrl": "audio/truyen-kieu-5.mp3",
+     "durationSec": 793.5,
+     "sizeBytes": 4761309,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-6",
+     "title": "Phần 6",
+     "audioUrl": "audio/truyen-kieu-6.mp3",
+     "durationSec": 779.6,
+     "sizeBytes": 4677789,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-7",
+     "title": "Phần 7",
+     "audioUrl": "audio/truyen-kieu-7.mp3",
+     "durationSec": 778.0,
+     "sizeBytes": 4667997,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-8",
+     "title": "Phần 8",
+     "audioUrl": "audio/truyen-kieu-8.mp3",
+     "durationSec": 775.4,
+     "sizeBytes": 4652733,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-9",
+     "title": "Phần 9",
+     "audioUrl": "audio/truyen-kieu-9.mp3",
+     "durationSec": 771.2,
+     "sizeBytes": 4627389,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-10",
+     "title": "Phần 10",
+     "audioUrl": "audio/truyen-kieu-10.mp3",
+     "durationSec": 780.0,
+     "sizeBytes": 4680237,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-11",
+     "title": "Phần 11",
+     "audioUrl": "audio/truyen-kieu-11.mp3",
+     "durationSec": 771.6,
+     "sizeBytes": 4629981,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-12",
+     "title": "Phần 12",
+     "audioUrl": "audio/truyen-kieu-12.mp3",
+     "durationSec": 788.0,
+     "sizeBytes": 4728189,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-13",
+     "title": "Phần 13",
+     "audioUrl": "audio/truyen-kieu-13.mp3",
+     "durationSec": 781.5,
+     "sizeBytes": 4689165,
      "mimeType": "audio/mpeg"
     }
    ]
@@ -706,6 +1102,75 @@
      "audioUrl": "audio/phat-giao-triet-hoc-trich-2.mp3",
      "durationSec": 396.2,
      "sizeBytes": 2377245,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "phat-giao-dai-quan-trich",
+   "title": "Phật giáo đại quan (trích): Giáo lý của đạo Phật",
+   "author": {
+    "name": "Phạm Quỳnh",
+    "birthYear": 1892,
+    "deathYear": 1945
+   },
+   "description": "Trích bài diễn thuyết Phật giáo đại quan (1921, in 1924) của Phạm Quỳnh: giáo lý đạo Phật, gồm triết lý (Tứ diệu đế, luân hồi, nghiệp báo, Niết bàn, Thập nhị nhân duyên), luân lý và chế độ.",
+   "language": "vi",
+   "year": 1924,
+   "categories": [
+    "phat-hoc"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Phạm Quỳnh mất năm 1945; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Ph%E1%BA%ADt_gi%C3%A1o_%C4%91%E1%BA%A1i_quan/II",
+    "checkedAt": "2027-01-01",
+    "notes": "Trích nguyên văn trọn các mục từ 'Giáo-lý của đạo Phật' đến hết 'Nói về luân-lý và chế-độ' trong phần II 'Phật-lý uyên-nguyên'; không đọc mục 'Nguyên-nhân đạo Phật' và 'Đạo Phật duyên-cách'. Nguồn Wikisource, chuyển tự từ bản quét 'Phat giao dai quan.pdf'; cả 104 trang (tr. 6–109) đều Đã hiệu đính. Chữ Hán trong bài được giữ trong text/ nhưng bỏ khỏi đầu vào TTS."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Giáo lý của đạo Phật (1/5)",
+     "audioUrl": "audio/phat-giao-dai-quan-trich-1.mp3",
+     "durationSec": 653.1,
+     "sizeBytes": 3919053,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Giáo lý của đạo Phật (2/5)",
+     "audioUrl": "audio/phat-giao-dai-quan-trich-2.mp3",
+     "durationSec": 542.2,
+     "sizeBytes": 3253485,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Giáo lý của đạo Phật (3/5)",
+     "audioUrl": "audio/phat-giao-dai-quan-trich-3.mp3",
+     "durationSec": 531.8,
+     "sizeBytes": 3190845,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-4",
+     "title": "Giáo lý của đạo Phật (4/5)",
+     "audioUrl": "audio/phat-giao-dai-quan-trich-4.mp3",
+     "durationSec": 611.4,
+     "sizeBytes": 3668781,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-5",
+     "title": "Giáo lý của đạo Phật (5/5)",
+     "audioUrl": "audio/phat-giao-dai-quan-trich-5.mp3",
+     "durationSec": 565.8,
+     "sizeBytes": 3394893,
      "mimeType": "audio/mpeg"
     }
    ]
