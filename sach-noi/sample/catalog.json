@@ -1,492 +1,714 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:00:00Z",
-  "title": "Sách Nói — văn học Việt Nam thuộc về công chúng",
-  "featured": [
-    "lao-hac",
-    "hai-dua-tre",
-    "chi-pheo"
-  ],
-  "categories": [
+ "schemaVersion": 1,
+ "generatedAt": "2027-01-01T00:00:00Z",
+ "title": "Sách Nói — văn học Việt Nam thuộc về công chúng",
+ "featured": [
+  "phat-giao-tran-trong-kim",
+  "lao-hac",
+  "hai-dua-tre",
+  "chi-pheo"
+ ],
+ "categories": [
+  {
+   "id": "truyen-ngan",
+   "name": "Truyện ngắn"
+  },
+  {
+   "id": "tieu-thuyet",
+   "name": "Tiểu thuyết"
+  },
+  {
+   "id": "tho",
+   "name": "Thơ và truyện thơ"
+  },
+  {
+   "id": "ngu-van-thpt",
+   "name": "Trong chương trình Ngữ văn"
+  },
+  {
+   "id": "nam-bo",
+   "name": "Văn học Nam Bộ"
+  },
+  {
+   "id": "phat-hoc",
+   "name": "Phật học · Chánh niệm"
+  }
+ ],
+ "books": [
+  {
+   "id": "lao-hac",
+   "title": "Lão Hạc",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn về một lão nông nghèo thương con, thương con chó Vàng, và giữ trọn lòng tự trọng đến phút cuối.",
+   "language": "vi",
+   "year": 1943,
+   "categories": [
+    "truyen-ngan",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/L%C3%A3o_H%E1%BA%A1c",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
     {
-      "id": "truyen-ngan",
-      "name": "Truyện ngắn"
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/lao-hac-1.mp3",
+     "durationSec": 676.7,
+     "sizeBytes": 4060317,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "tieu-thuyet",
-      "name": "Tiểu thuyết"
-    },
-    {
-      "id": "tho",
-      "name": "Thơ và truyện thơ"
-    },
-    {
-      "id": "ngu-van-thpt",
-      "name": "Trong chương trình Ngữ văn"
-    },
-    {
-      "id": "nam-bo",
-      "name": "Văn học Nam Bộ"
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/lao-hac-2.mp3",
+     "durationSec": 637.5,
+     "sizeBytes": 3825021,
+     "mimeType": "audio/mpeg"
     }
-  ],
-  "books": [
+   ]
+  },
+  {
+   "id": "chi-pheo",
+   "title": "Chí Phèo",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Câu chuyện Chí Phèo ở làng Vũ Đại bị đẩy vào con đường tha hóa và khát vọng được làm người lương thiện. Đọc theo bản in năm 1941, khi truyện mang tên Đôi lứa xứng đôi.",
+   "language": "vi",
+   "year": 1941,
+   "categories": [
+    "truyen-ngan",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Ch%C3%AD_Ph%C3%A8o",
+    "checkedAt": "2027-01-01",
+    "notes": "Văn bản theo bản in 1941 (tập Đôi lứa xứng đôi, Đời Mới), trang Wikisource chuyển tự từ bản quét 'Doi lua xung doi.pdf' tr. 9–62, các trang đều ở mức Đã hiệu đính/Đã phê chuẩn. Đầu truyện in tên 'Đôi lứa xứng đôi'."
+   },
+   "chapters": [
     {
-      "id": "lao-hac",
-      "title": "Lão Hạc",
-      "author": {
-        "name": "Nam Cao",
-        "birthYear": 1915,
-        "deathYear": 1951
-      },
-      "description": "Truyện ngắn về một lão nông nghèo thương con, thương con chó Vàng, và giữ trọn lòng tự trọng đến phút cuối.",
-      "language": "vi",
-      "year": 1943,
-      "categories": [
-        "truyen-ngan",
-        "ngu-van-thpt"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/L%C3%A3o_H%E1%BA%A1c",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/lao-hac-1.mp3",
-          "durationSec": 676.7,
-          "sizeBytes": 4060317,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/lao-hac-2.mp3",
-          "durationSec": 637.5,
-          "sizeBytes": 3825021,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/chi-pheo-1.mp3",
+     "durationSec": 749.2,
+     "sizeBytes": 4495629,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "chi-pheo",
-      "title": "Chí Phèo",
-      "author": {
-        "name": "Nam Cao",
-        "birthYear": 1915,
-        "deathYear": 1951
-      },
-      "description": "Câu chuyện Chí Phèo ở làng Vũ Đại bị đẩy vào con đường tha hóa và khát vọng được làm người lương thiện. Đọc theo bản in năm 1941, khi truyện mang tên Đôi lứa xứng đôi.",
-      "language": "vi",
-      "year": 1941,
-      "categories": [
-        "truyen-ngan",
-        "ngu-van-thpt"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/Ch%C3%AD_Ph%C3%A8o",
-        "checkedAt": "2027-01-01",
-        "notes": "Văn bản theo bản in 1941 (tập Đôi lứa xứng đôi, Đời Mới), trang Wikisource chuyển tự từ bản quét 'Doi lua xung doi.pdf' tr. 9–62, các trang đều ở mức Đã hiệu đính/Đã phê chuẩn. Đầu truyện in tên 'Đôi lứa xứng đôi'."
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/chi-pheo-1.mp3",
-          "durationSec": 749.2,
-          "sizeBytes": 4495629,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/chi-pheo-2.mp3",
-          "durationSec": 504.5,
-          "sizeBytes": 3027117,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-3",
-          "title": "Phần 3",
-          "audioUrl": "audio/chi-pheo-3.mp3",
-          "durationSec": 613.4,
-          "sizeBytes": 3680733,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-4",
-          "title": "Phần 4",
-          "audioUrl": "audio/chi-pheo-4.mp3",
-          "durationSec": 738.7,
-          "sizeBytes": 4432413,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-5",
-          "title": "Phần 5",
-          "audioUrl": "audio/chi-pheo-5.mp3",
-          "durationSec": 519.0,
-          "sizeBytes": 3114381,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-6",
-          "title": "Phần 6",
-          "audioUrl": "audio/chi-pheo-6.mp3",
-          "durationSec": 645.0,
-          "sizeBytes": 3870237,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-7",
-          "title": "Phần 7",
-          "audioUrl": "audio/chi-pheo-7.mp3",
-          "durationSec": 679.4,
-          "sizeBytes": 4076445,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/chi-pheo-2.mp3",
+     "durationSec": 504.5,
+     "sizeBytes": 3027117,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "trang-sang",
-      "title": "Trăng sáng",
-      "author": {
-        "name": "Nam Cao",
-        "birthYear": 1915,
-        "deathYear": 1951
-      },
-      "description": "Truyện ngắn về Điền, một nhà văn nghèo giằng co giữa thứ văn chương thoát ly ánh trăng đẹp và cuộc sống lam lũ quanh mình.",
-      "language": "vi",
-      "year": 1942,
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/Tr%C4%83ng_s%C3%A1ng",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/trang-sang-1.mp3",
-          "durationSec": 648.0,
-          "sizeBytes": 3888237,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/trang-sang-2.mp3",
-          "durationSec": 627.8,
-          "sizeBytes": 3767277,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-3",
+     "title": "Phần 3",
+     "audioUrl": "audio/chi-pheo-3.mp3",
+     "durationSec": 613.4,
+     "sizeBytes": 3680733,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "doi-thua",
-      "title": "Đời thừa",
-      "author": {
-        "name": "Nam Cao",
-        "birthYear": 1915,
-        "deathYear": 1951
-      },
-      "description": "Truyện ngắn về Hộ, một nhà văn có hoài bão lớn bị gánh nặng cơm áo làm cho bế tắc, và những dằn vặt của anh với người vợ hiền.",
-      "language": "vi",
-      "year": 1943,
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/%C4%90%E1%BB%9Di_th%E1%BB%ABa",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/doi-thua-1.mp3",
-          "durationSec": 547.3,
-          "sizeBytes": 3284301,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/doi-thua-2.mp3",
-          "durationSec": 541.6,
-          "sizeBytes": 3250029,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-3",
-          "title": "Phần 3",
-          "audioUrl": "audio/doi-thua-3.mp3",
-          "durationSec": 548.7,
-          "sizeBytes": 3292221,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-4",
+     "title": "Phần 4",
+     "audioUrl": "audio/chi-pheo-4.mp3",
+     "durationSec": 738.7,
+     "sizeBytes": 4432413,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "mot-bua-no",
-      "title": "Một bữa no",
-      "author": {
-        "name": "Nam Cao",
-        "birthYear": 1915,
-        "deathYear": 1951
-      },
-      "description": "Truyện ngắn về một bà lão nghèo, đói đến cùng đường, tìm đến nhà chủ nơi đứa cháu gái đang làm con nuôi để được một bữa ăn no.",
-      "language": "vi",
-      "year": 1943,
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/M%E1%BB%99t_b%E1%BB%AFa_no",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/mot-bua-no-1.mp3",
-          "durationSec": 683.0,
-          "sizeBytes": 4098477,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/mot-bua-no-2.mp3",
-          "durationSec": 703.0,
-          "sizeBytes": 4218285,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-5",
+     "title": "Phần 5",
+     "audioUrl": "audio/chi-pheo-5.mp3",
+     "durationSec": 519.0,
+     "sizeBytes": 3114381,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "hai-dua-tre",
-      "title": "Hai đứa trẻ",
-      "author": {
-        "name": "Thạch Lam",
-        "birthYear": 1910,
-        "deathYear": 1942
-      },
-      "description": "Một chiều tối nơi phố huyện nghèo, hai chị em Liên và An thức chờ chuyến tàu đêm đi qua.",
-      "language": "vi",
-      "year": 1938,
-      "categories": [
-        "truyen-ngan",
-        "ngu-van-thpt"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/Hai_%C4%91%E1%BB%A9a_tr%E1%BA%BB",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Phần 1",
-          "audioUrl": "audio/hai-dua-tre-1.mp3",
-          "durationSec": 458.5,
-          "sizeBytes": 2751501,
-          "mimeType": "audio/mpeg"
-        },
-        {
-          "id": "chuong-2",
-          "title": "Phần 2",
-          "audioUrl": "audio/hai-dua-tre-2.mp3",
-          "durationSec": 456.7,
-          "sizeBytes": 2740701,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-6",
+     "title": "Phần 6",
+     "audioUrl": "audio/chi-pheo-6.mp3",
+     "durationSec": 645.0,
+     "sizeBytes": 3870237,
+     "mimeType": "audio/mpeg"
     },
     {
-      "id": "gio-lanh-dau-mua",
-      "title": "Gió lạnh đầu mùa",
-      "author": {
-        "name": "Thạch Lam",
-        "birthYear": 1910,
-        "deathYear": 1942
-      },
-      "description": "Truyện ngắn về hai chị em Sơn và Lan trong ngày gió lạnh đầu đông, và tấm áo bông cũ đem cho cô bé hàng xóm nghèo.",
-      "language": "vi",
-      "year": 1937,
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/Gi%C3%B3_l%E1%BA%A1nh_%C4%91%E1%BA%A7u_m%C3%B9a",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Toàn truyện",
-          "audioUrl": "audio/gio-lanh-dau-mua-1.mp3",
-          "durationSec": 671.4,
-          "sizeBytes": 4028637,
-          "mimeType": "audio/mpeg"
-        }
-      ]
-    },
-    {
-      "id": "duoi-bong-hoang-lan",
-      "title": "Dưới bóng hoàng lan",
-      "author": {
-        "name": "Thạch Lam",
-        "birthYear": 1910,
-        "deathYear": 1942
-      },
-      "description": "Truyện ngắn về Thanh trở về ngôi nhà của bà, nơi có cây hoàng lan và cô Nga vẫn lặng lẽ chờ đợi.",
-      "language": "vi",
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/D%C6%B0%E1%BB%9Bi_b%C3%B3ng_ho%C3%A0ng_lan",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Toàn truyện",
-          "audioUrl": "audio/duoi-bong-hoang-lan-1.mp3",
-          "durationSec": 738.8,
-          "sizeBytes": 4432845,
-          "mimeType": "audio/mpeg"
-        }
-      ]
-    },
-    {
-      "id": "nha-me-le",
-      "title": "Nhà mẹ Lê",
-      "author": {
-        "name": "Thạch Lam",
-        "birthYear": 1910,
-        "deathYear": 1942
-      },
-      "description": "Truyện ngắn về mẹ Lê, người đàn bà nghèo một mình nuôi mười một đứa con ở một phố chợ tồi tàn.",
-      "language": "vi",
-      "categories": [
-        "truyen-ngan"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/Nh%C3%A0_m%E1%BA%B9_L%C3%AA",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Toàn truyện",
-          "audioUrl": "audio/nha-me-le-1.mp3",
-          "durationSec": 700.2,
-          "sizeBytes": 4201725,
-          "mimeType": "audio/mpeg"
-        }
-      ]
-    },
-    {
-      "id": "song-chet-mac-bay",
-      "title": "Sống chết mặc bay",
-      "author": {
-        "name": "Phạm Duy Tốn",
-        "deathYear": 1924
-      },
-      "description": "Truyện ngắn năm 1918: đêm đê sắp vỡ, dân phu vật lộn với nước lũ trong khi quan phụ mẫu mải mê ván bài trong đình.",
-      "language": "vi",
-      "year": 1918,
-      "categories": [
-        "truyen-ngan",
-        "ngu-van-thpt"
-      ],
-      "narration": {
-        "ai": true,
-        "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
-        "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
-      },
-      "rights": {
-        "status": "public_domain",
-        "basis": "Tác giả Phạm Duy Tốn mất năm 1924; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
-        "textSource": "https://vi.wikisource.org/wiki/S%E1%BB%91ng_ch%E1%BA%BFt_m%E1%BA%B7c_bay",
-        "checkedAt": "2027-01-01"
-      },
-      "chapters": [
-        {
-          "id": "chuong-1",
-          "title": "Toàn truyện",
-          "audioUrl": "audio/song-chet-mac-bay-1.mp3",
-          "durationSec": 480.6,
-          "sizeBytes": 2883693,
-          "mimeType": "audio/mpeg"
-        }
-      ]
+     "id": "chuong-7",
+     "title": "Phần 7",
+     "audioUrl": "audio/chi-pheo-7.mp3",
+     "durationSec": 679.4,
+     "sizeBytes": 4076445,
+     "mimeType": "audio/mpeg"
     }
-  ]
+   ]
+  },
+  {
+   "id": "trang-sang",
+   "title": "Trăng sáng",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn về Điền, một nhà văn nghèo giằng co giữa thứ văn chương thoát ly ánh trăng đẹp và cuộc sống lam lũ quanh mình.",
+   "language": "vi",
+   "year": 1942,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Tr%C4%83ng_s%C3%A1ng",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/trang-sang-1.mp3",
+     "durationSec": 648.0,
+     "sizeBytes": 3888237,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/trang-sang-2.mp3",
+     "durationSec": 627.8,
+     "sizeBytes": 3767277,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "doi-thua",
+   "title": "Đời thừa",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn về Hộ, một nhà văn có hoài bão lớn bị gánh nặng cơm áo làm cho bế tắc, và những dằn vặt của anh với người vợ hiền.",
+   "language": "vi",
+   "year": 1943,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/%C4%90%E1%BB%9Di_th%E1%BB%ABa",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/doi-thua-1.mp3",
+     "durationSec": 547.3,
+     "sizeBytes": 3284301,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/doi-thua-2.mp3",
+     "durationSec": 541.6,
+     "sizeBytes": 3250029,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Phần 3",
+     "audioUrl": "audio/doi-thua-3.mp3",
+     "durationSec": 548.7,
+     "sizeBytes": 3292221,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "mot-bua-no",
+   "title": "Một bữa no",
+   "author": {
+    "name": "Nam Cao",
+    "birthYear": 1915,
+    "deathYear": 1951
+   },
+   "description": "Truyện ngắn về một bà lão nghèo, đói đến cùng đường, tìm đến nhà chủ nơi đứa cháu gái đang làm con nuôi để được một bữa ăn no.",
+   "language": "vi",
+   "year": 1943,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Nam Cao mất năm 1951; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/M%E1%BB%99t_b%E1%BB%AFa_no",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/mot-bua-no-1.mp3",
+     "durationSec": 683.0,
+     "sizeBytes": 4098477,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/mot-bua-no-2.mp3",
+     "durationSec": 703.0,
+     "sizeBytes": 4218285,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "hai-dua-tre",
+   "title": "Hai đứa trẻ",
+   "author": {
+    "name": "Thạch Lam",
+    "birthYear": 1910,
+    "deathYear": 1942
+   },
+   "description": "Một chiều tối nơi phố huyện nghèo, hai chị em Liên và An thức chờ chuyến tàu đêm đi qua.",
+   "language": "vi",
+   "year": 1938,
+   "categories": [
+    "truyen-ngan",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Hai_%C4%91%E1%BB%A9a_tr%E1%BA%BB",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Phần 1",
+     "audioUrl": "audio/hai-dua-tre-1.mp3",
+     "durationSec": 458.5,
+     "sizeBytes": 2751501,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phần 2",
+     "audioUrl": "audio/hai-dua-tre-2.mp3",
+     "durationSec": 456.7,
+     "sizeBytes": 2740701,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "gio-lanh-dau-mua",
+   "title": "Gió lạnh đầu mùa",
+   "author": {
+    "name": "Thạch Lam",
+    "birthYear": 1910,
+    "deathYear": 1942
+   },
+   "description": "Truyện ngắn về hai chị em Sơn và Lan trong ngày gió lạnh đầu đông, và tấm áo bông cũ đem cho cô bé hàng xóm nghèo.",
+   "language": "vi",
+   "year": 1937,
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Gi%C3%B3_l%E1%BA%A1nh_%C4%91%E1%BA%A7u_m%C3%B9a",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/gio-lanh-dau-mua-1.mp3",
+     "durationSec": 671.4,
+     "sizeBytes": 4028637,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "duoi-bong-hoang-lan",
+   "title": "Dưới bóng hoàng lan",
+   "author": {
+    "name": "Thạch Lam",
+    "birthYear": 1910,
+    "deathYear": 1942
+   },
+   "description": "Truyện ngắn về Thanh trở về ngôi nhà của bà, nơi có cây hoàng lan và cô Nga vẫn lặng lẽ chờ đợi.",
+   "language": "vi",
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/D%C6%B0%E1%BB%9Bi_b%C3%B3ng_ho%C3%A0ng_lan",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/duoi-bong-hoang-lan-1.mp3",
+     "durationSec": 738.8,
+     "sizeBytes": 4432845,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "nha-me-le",
+   "title": "Nhà mẹ Lê",
+   "author": {
+    "name": "Thạch Lam",
+    "birthYear": 1910,
+    "deathYear": 1942
+   },
+   "description": "Truyện ngắn về mẹ Lê, người đàn bà nghèo một mình nuôi mười một đứa con ở một phố chợ tồi tàn.",
+   "language": "vi",
+   "categories": [
+    "truyen-ngan"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Thạch Lam mất năm 1942; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Nh%C3%A0_m%E1%BA%B9_L%C3%AA",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/nha-me-le-1.mp3",
+     "durationSec": 700.2,
+     "sizeBytes": 4201725,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "song-chet-mac-bay",
+   "title": "Sống chết mặc bay",
+   "author": {
+    "name": "Phạm Duy Tốn",
+    "deathYear": 1924
+   },
+   "description": "Truyện ngắn năm 1918: đêm đê sắp vỡ, dân phu vật lộn với nước lũ trong khi quan phụ mẫu mải mê ván bài trong đình.",
+   "language": "vi",
+   "year": 1918,
+   "categories": [
+    "truyen-ngan",
+    "ngu-van-thpt"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Phạm Duy Tốn mất năm 1924; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/S%E1%BB%91ng_ch%E1%BA%BFt_m%E1%BA%B7c_bay",
+    "checkedAt": "2027-01-01"
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Toàn truyện",
+     "audioUrl": "audio/song-chet-mac-bay-1.mp3",
+     "durationSec": 480.6,
+     "sizeBytes": 2883693,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "phat-giao-tran-trong-kim",
+   "title": "Phật giáo: ba bài diễn thuyết",
+   "author": {
+    "name": "Trần Trọng Kim",
+    "birthYear": 1883,
+    "deathYear": 1953
+   },
+   "description": "Ba bài diễn thuyết của Trần Trọng Kim giảng cho hội viên Hội Phật giáo: đạo Phật đối với đời sống (Tứ diệu đế, Bát chính đạo), thuyết Thập nhị nhân duyên, và hai phái Tiểu thặng, Đại thặng.",
+   "language": "vi",
+   "categories": [
+    "phat-hoc"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Trần Trọng Kim mất năm 1953; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Ph%E1%BA%ADt_gi%C3%A1o",
+    "checkedAt": "2027-01-01",
+    "notes": "Nguồn Wikisource, chuyển tự từ bản quét 'Phật giáo.pdf' (Tân Việt, in lần thứ hai 1958) tr. 5–104: 94 trang Đã hiệu đính, 2 trang Đã phê chuẩn, 4 trang trắng. Lời mở đầu do chính tác giả ký. Bỏ dòng số La Mã đứng riêng ở đầu mỗi bài (tiêu đề điều hướng), tên bài được giữ."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Lời mở đầu",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-1.mp3",
+     "durationSec": 296.0,
+     "sizeBytes": 1776477,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Bài 1: Phật giáo đối với cuộc nhân sinh (1/5)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-2.mp3",
+     "durationSec": 564.4,
+     "sizeBytes": 3386541,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-3",
+     "title": "Bài 1: Phật giáo đối với cuộc nhân sinh (2/5)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-3.mp3",
+     "durationSec": 621.5,
+     "sizeBytes": 3729405,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-4",
+     "title": "Bài 1: Phật giáo đối với cuộc nhân sinh (3/5)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-4.mp3",
+     "durationSec": 638.1,
+     "sizeBytes": 3828909,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-5",
+     "title": "Bài 1: Phật giáo đối với cuộc nhân sinh (4/5)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-5.mp3",
+     "durationSec": 578.3,
+     "sizeBytes": 3470205,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-6",
+     "title": "Bài 1: Phật giáo đối với cuộc nhân sinh (5/5)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-6.mp3",
+     "durationSec": 555.0,
+     "sizeBytes": 3330093,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-7",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (1/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-7.mp3",
+     "durationSec": 509.3,
+     "sizeBytes": 3056205,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-8",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (2/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-8.mp3",
+     "durationSec": 561.2,
+     "sizeBytes": 3367245,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-9",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (3/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-9.mp3",
+     "durationSec": 465.8,
+     "sizeBytes": 2795277,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-10",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (4/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-10.mp3",
+     "durationSec": 518.7,
+     "sizeBytes": 3112653,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-11",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (5/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-11.mp3",
+     "durationSec": 499.7,
+     "sizeBytes": 2998173,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-12",
+     "title": "Bài 2: Thuyết Thập nhị nhân duyên (6/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-12.mp3",
+     "durationSec": 453.0,
+     "sizeBytes": 2718093,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-13",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (1/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-13.mp3",
+     "durationSec": 531.9,
+     "sizeBytes": 3191565,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-14",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (2/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-14.mp3",
+     "durationSec": 532.5,
+     "sizeBytes": 3195165,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-15",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (3/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-15.mp3",
+     "durationSec": 492.9,
+     "sizeBytes": 2957421,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-16",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (4/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-16.mp3",
+     "durationSec": 559.5,
+     "sizeBytes": 3357309,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-17",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (5/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-17.mp3",
+     "durationSec": 543.2,
+     "sizeBytes": 3259389,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-18",
+     "title": "Bài 3: Phật giáo Tiểu thặng và Đại thặng (6/6)",
+     "audioUrl": "audio/phat-giao-tran-trong-kim-18.mp3",
+     "durationSec": 516.2,
+     "sizeBytes": 3097389,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  },
+  {
+   "id": "phat-giao-triet-hoc-trich",
+   "title": "Phật giáo triết học (trích): Phật ra đời và chuyển pháp luân",
+   "author": {
+    "name": "Phan Văn Hùm",
+    "birthYear": 1902,
+    "deathYear": 1946
+   },
+   "description": "Hai tiết trong phần Lịch sử phát triển của Phật giáo, sách Phật giáo triết học (1942) của Phan Văn Hùm: cuộc đời Đức Phật, bài pháp đầu tiên về Tứ diệu đế và con đường bát chánh.",
+   "language": "vi",
+   "year": 1942,
+   "categories": [
+    "phat-hoc"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Nam Minh (giọng nam) — vi-VN-NamMinhNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts 7.4.2, tốc độ -10%"
+   },
+   "rights": {
+    "status": "public_domain",
+    "basis": "Tác giả Phan Văn Hùm mất năm 1946; đã hết thời hạn bảo hộ quyền tài sản (50 năm sau năm tác giả chết), Luật SHTT Điều 27.2.b. Văn bản chép nguyên văn từ Wikisource; audio do giọng đọc AI tạo.",
+    "textSource": "https://vi.wikisource.org/wiki/Ph%E1%BA%ADt_gi%C3%A1o_tri%E1%BA%BFt_h%E1%BB%8Dc",
+    "checkedAt": "2027-01-01",
+    "notes": "Trích nguyên văn hai tiết I-3 và I-4 (đọc trọn từng tiết, không cắt trong tiết). Nguồn Wikisource, chuyển tự từ bản quét 'Phat giao triet hoc.pdf'; I-3 là tr. 31–44, I-4 là tr. 45–51, cả 21 trang đều Đã hiệu đính. Trong bài có nhiều từ Phạn viết chữ Latinh (Çâkya Muni, Vârânasi, dharmacakra…), giọng đọc tiếng Việt có thể đọc sai các từ này."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Çâkya Muni ra đời",
+     "audioUrl": "audio/phat-giao-triet-hoc-trich-1.mp3",
+     "durationSec": 781.1,
+     "sizeBytes": 4687005,
+     "mimeType": "audio/mpeg"
+    },
+    {
+     "id": "chuong-2",
+     "title": "Phật chuyển pháp luân",
+     "audioUrl": "audio/phat-giao-triet-hoc-trich-2.mp3",
+     "durationSec": 396.2,
+     "sizeBytes": 2377245,
+     "mimeType": "audio/mpeg"
+    }
+   ]
+  }
+ ]
 }
