@@ -709,6 +709,40 @@
      "mimeType": "audio/mpeg"
     }
    ]
+  },
+  {
+   "id": "hieu-ve-trai-tim-gioi-thieu",
+   "title": "Giới thiệu: Hiểu về trái tim (Minh Niệm)",
+   "author": {
+    "name": "Sách Nói giới thiệu"
+   },
+   "description": "Lời giới thiệu ngắn về cuốn Hiểu về trái tim của thầy Minh Niệm (First News). Sách còn bản quyền nên Sách Nói KHÔNG đọc nội dung. Để nghe trọn bộ, hãy tìm bản sách nói \"Hiểu về trái tim, phiên bản 50 nghệ sĩ Việt\" trên Voiz FM; bấm đường dẫn ở cuối trang này để mở.",
+   "language": "vi",
+   "categories": [
+    "phat-hoc"
+   ],
+   "narration": {
+    "ai": true,
+    "voice": "Hoài My (giọng nữ) — vi-VN-HoaiMyNeural",
+    "engine": "Microsoft Edge TTS (Azure Neural TTS) qua edge-tts"
+   },
+   "rights": {
+    "status": "original",
+    "basis": "Lời giới thiệu do dự án Sách Nói tự viết, không trích nội dung sách. Tác phẩm Hiểu về trái tim (Minh Niệm) còn được bảo hộ bản quyền và không được phát trong app.",
+    "textSource": "https://open.spotify.com/episode/5L9LgnfZGGIs0h9Ms1fwrT",
+    "checkedAt": "2027-01-01",
+    "notes": "textSource là đường dẫn tới tập podcast của Voiz FM giới thiệu bản sách nói 50 nghệ sĩ Việt; chưa xác minh được điều khoản cấp phép giữa Voiz FM và First News."
+   },
+   "chapters": [
+    {
+     "id": "chuong-1",
+     "title": "Lời giới thiệu và nơi nghe bản chính thức",
+     "audioUrl": "audio/hieu-ve-trai-tim-gioi-thieu-1.mp3",
+     "durationSec": 39,
+     "sizeBytes": 234288,
+     "mimeType": "audio/mpeg"
+    }
+   ]
   }
  ]
 }
