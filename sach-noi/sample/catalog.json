@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "title": "Sách Nói — dữ liệu mẫu",
+  "featured": [
+    "lao-hac",
+    "so-do",
+    "hai-dua-tre"
+  ],
+  "categories": [
+    {
+      "id": "truyen-ngan",
+      "name": "Truyện ngắn"
+    },
+    {
+      "id": "tieu-thuyet",
+      "name": "Tiểu thuyết"
+    },
+    {
+      "id": "ngu-van-thpt",
+      "name": "Trong chương trình Ngữ văn"
+    },
+    {
+      "id": "nam-bo",
+      "name": "Văn học Nam Bộ"
+    }
+  ],
+  "books": [
+    {
+      "id": "lao-hac",
+      "title": "Lão Hạc",
+      "author": {
+        "name": "Nam Cao",
+        "birthYear": 1915,
+        "deathYear": 1951
+      },
+      "description": "Truyện ngắn về một lão nông nghèo thương con, thương con chó Vàng, và giữ trọn lòng tự trọng đến phút cuối.",
+      "language": "vi",
+      "year": 1943,
+      "categories": [
+        "truyen-ngan",
+        "ngu-van-thpt"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1951; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/L%C3%A3o_H%E1%BA%A1c",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Phần 1",
+          "audioUrl": "audio/lao-hac-1.wav",
+          "durationSec": 18,
+          "sizeBytes": 144044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-2",
+          "title": "Phần 2",
+          "audioUrl": "audio/lao-hac-2.wav",
+          "durationSec": 22,
+          "sizeBytes": 176044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    },
+    {
+      "id": "chi-pheo",
+      "title": "Chí Phèo",
+      "author": {
+        "name": "Nam Cao",
+        "birthYear": 1915,
+        "deathYear": 1951
+      },
+      "description": "Câu chuyện người nông dân lương thiện bị đẩy vào con đường tha hóa ở làng Vũ Đại, và khát vọng được làm người.",
+      "language": "vi",
+      "year": 1941,
+      "categories": [
+        "truyen-ngan",
+        "ngu-van-thpt"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1951; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/Ch%C3%AD_Ph%C3%A8o",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Phần 1",
+          "audioUrl": "audio/chi-pheo-1.wav",
+          "durationSec": 20,
+          "sizeBytes": 160044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-2",
+          "title": "Phần 2",
+          "audioUrl": "audio/chi-pheo-2.wav",
+          "durationSec": 16,
+          "sizeBytes": 128044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-3",
+          "title": "Phần 3",
+          "audioUrl": "audio/chi-pheo-3.wav",
+          "durationSec": 14,
+          "sizeBytes": 112044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    },
+    {
+      "id": "hai-dua-tre",
+      "title": "Hai đứa trẻ",
+      "author": {
+        "name": "Thạch Lam",
+        "birthYear": 1910,
+        "deathYear": 1942
+      },
+      "description": "Một chiều tối nơi phố huyện nghèo, hai chị em chờ chuyến tàu đêm đi qua như chờ một chút ánh sáng của thế giới khác.",
+      "language": "vi",
+      "year": 1938,
+      "categories": [
+        "truyen-ngan",
+        "ngu-van-thpt"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1942; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/Hai_%C4%91%E1%BB%A9a_tr%E1%BA%BB",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Toàn truyện",
+          "audioUrl": "audio/hai-dua-tre-1.wav",
+          "durationSec": 24,
+          "sizeBytes": 192044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    },
+    {
+      "id": "so-do",
+      "title": "Số đỏ",
+      "author": {
+        "name": "Vũ Trọng Phụng",
+        "birthYear": 1912,
+        "deathYear": 1939
+      },
+      "description": "Tiểu thuyết trào phúng về con đường thăng tiến may mắn của Xuân Tóc Đỏ giữa xã hội thượng lưu Hà Nội thời Âu hóa.",
+      "language": "vi",
+      "year": 1936,
+      "categories": [
+        "tieu-thuyet",
+        "ngu-van-thpt"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1939; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/S%E1%BB%91_%C4%91%E1%BB%8F",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Chương 1",
+          "audioUrl": "audio/so-do-1.wav",
+          "durationSec": 15,
+          "sizeBytes": 120044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-2",
+          "title": "Chương 2",
+          "audioUrl": "audio/so-do-2.wav",
+          "durationSec": 15,
+          "sizeBytes": 120044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-3",
+          "title": "Chương 3",
+          "audioUrl": "audio/so-do-3.wav",
+          "durationSec": 15,
+          "sizeBytes": 120044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    },
+    {
+      "id": "tat-den",
+      "title": "Tắt đèn",
+      "author": {
+        "name": "Ngô Tất Tố",
+        "birthYear": 1893,
+        "deathYear": 1954
+      },
+      "description": "Chị Dậu xoay xở giữa mùa sưu thuế để cứu chồng, bức tranh chân thực về nông thôn Bắc Bộ trước Cách mạng.",
+      "language": "vi",
+      "year": 1937,
+      "categories": [
+        "tieu-thuyet",
+        "ngu-van-thpt"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1954; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/T%E1%BA%AFt_%C4%91%C3%A8n",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Chương 1",
+          "audioUrl": "audio/tat-den-1.wav",
+          "durationSec": 20,
+          "sizeBytes": 160044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-2",
+          "title": "Chương 2",
+          "audioUrl": "audio/tat-den-2.wav",
+          "durationSec": 18,
+          "sizeBytes": 144044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    },
+    {
+      "id": "cha-con-nghia-nang",
+      "title": "Cha con nghĩa nặng",
+      "author": {
+        "name": "Hồ Biểu Chánh",
+        "birthYear": 1884,
+        "deathYear": 1958
+      },
+      "description": "Tiểu thuyết Nam Bộ về tình cha con của anh Trần Văn Sửu, viết bằng lối kể mộc mạc, gần gũi của miền Tây.",
+      "language": "vi",
+      "year": 1929,
+      "categories": [
+        "tieu-thuyet",
+        "nam-bo"
+      ],
+      "narration": {
+        "ai": true,
+        "voice": "Giọng mẫu (âm báo giữ chỗ)",
+        "engine": "chưa có — audio giữ chỗ"
+      },
+      "rights": {
+        "status": "sample",
+        "basis": "Tác giả mất 1958; hết thời hạn bảo hộ theo Luật SHTT Điều 27.2.b, 27.2.c. Audio là âm báo giữ chỗ do dự án tự tạo.",
+        "textSource": "https://vi.wikisource.org/wiki/Cha_con_ngh%C4%A9a_n%E1%BA%B7ng",
+        "checkedAt": "2026-12-19"
+      },
+      "chapters": [
+        {
+          "id": "chuong-1",
+          "title": "Chương 1",
+          "audioUrl": "audio/cha-con-nghia-nang-1.wav",
+          "durationSec": 16,
+          "sizeBytes": 128044,
+          "mimeType": "audio/wav"
+        },
+        {
+          "id": "chuong-2",
+          "title": "Chương 2",
+          "audioUrl": "audio/cha-con-nghia-nang-2.wav",
+          "durationSec": 16,
+          "sizeBytes": 128044,
+          "mimeType": "audio/wav"
+        }
+      ]
+    }
+  ]
+}
