@@ -55,12 +55,36 @@ svg { display: block; }
 .goiYGiu { position: fixed; top: calc(var(--st) + 76px); right: calc(var(--sr) + 12px); background: var(--chu); color: #fff; font-size: 14px; padding: 6px 10px; border-radius: 10px; opacity: 0; transition: opacity .2s; pointer-events: none; }
 .goiYGiu.hien { opacity: .9; }
 
-/* ===== Chọn loại cờ (cờ vua / cờ tướng / cờ vây) ===== */
-.chonBo { flex: none; display: flex; justify-content: center; gap: 16px; padding: 2px 0 8px; }
-.nutBo { width: 64px; height: 64px; padding: 7px; border: 0; border-radius: 22px; background: #fff; cursor: pointer; opacity: .72;
-  box-shadow: 0 3px 0 rgba(46,42,74,.15), 0 6px 14px rgba(46,42,74,.08); transition: transform .2s, opacity .2s; }
-.nutBo svg { width: 100%; height: 100%; }
-.nutBo.chon { opacity: 1; transform: scale(1.14); background: #FFFBEA; box-shadow: 0 0 0 5px var(--vang), 0 6px 14px rgba(46,42,74,.12); }
+/* ===== Giới thiệu và chọn loại cờ (cờ vua / cờ tướng / cờ vây) ===== */
+.nutBoDang { padding: 7px !important; }
+.nutBoDang .ic { display: block; width: 100%; height: 100%; }
+.nutBoDang .ic svg { width: 100%; height: 100%; }
+.nutBoDang .doi { position: absolute; right: -5px; bottom: -5px; width: 26px; height: 26px; padding: 4px; border-radius: 50%; background: var(--cam); color: #fff; box-shadow: 0 2px 4px rgba(46,42,74,.25); }
+.nutBoDang .doi svg { width: 100%; height: 100%; display: block; }
+.tieuDeBo { flex: none; margin: 2px 0 8px; text-align: center; font-size: clamp(22px, 5.6vw, 34px); color: var(--chu); }
+.luoiBo { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr; gap: 14px; align-content: center; width: 100%; max-width: 560px; margin: 0 auto; }
+.theBo { position: relative; display: flex; align-items: center; gap: 14px; min-height: 140px; padding: 12px 14px 12px 12px; border: 0; border-radius: 26px; background: #fff; cursor: pointer; text-align: left;
+  font: inherit; color: var(--chu); box-shadow: 0 5px 0 rgba(46,42,74,.12), 0 10px 20px rgba(46,42,74,.08); transition: transform .2s; }
+.theBo .minhHoa { flex: none; width: clamp(104px, 31vw, 150px); aspect-ratio: 1; }
+.theBo .minhHoa svg { width: 100%; height: 100%; display: block; }
+.theBo .minhHoa.nhun { animation: nhunGiong .9s cubic-bezier(.3,1.5,.5,1); transform-origin: 50% 90%; }
+.theBo .chuBo { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.theBo .chuBo b { font-size: clamp(22px, 6vw, 30px); line-height: 1.1; }
+.theBo .chuBo small { font-size: clamp(13px, 3.6vw, 16px); line-height: 1.3; opacity: .78; }
+.theBo .saoBo { display: inline-flex; align-items: center; gap: 4px; margin-top: 3px; font-size: 14px; font-weight: 700; opacity: .55; }
+.theBo .saoBo.co { opacity: 1; color: #B77A00; }
+.theBo .saoBo i { width: 18px; height: 18px; display: block; } .theBo .saoBo i svg { width: 100%; height: 100%; display: block; }
+.theBo .dangChoi { position: absolute; right: 12px; top: 10px; padding: 3px 9px; border-radius: 10px; background: #E6FFEF; color: #1F8A50; font-size: 12px; font-weight: 700; }
+.theBo.chon { background: #FFFBEA; box-shadow: 0 0 0 6px var(--vang), 0 10px 20px rgba(46,42,74,.12); transform: scale(1.02); }
+.theBo:active { transform: translateY(3px); }
+#nutVaoBo.chuaChon { background: #C9C3E6; box-shadow: 0 7px 0 #AFA8D4; animation: none; }
+#nutVaoBo.chuaChon .icQuan { display: none; }
+@media (min-aspect-ratio: 5/4) {
+  .luoiBo { grid-template-columns: repeat(3, 1fr); max-width: 1040px; }
+  .theBo { flex-direction: column; text-align: center; padding: 16px 12px; gap: 8px; }
+  .theBo .chuBo { align-items: center; }
+  .theBo .minhHoa { width: min(38%, 26vh); }
+}
 
 /* ===== Bản đồ ===== */
 .banDo { flex: 1; min-height: 0; position: relative; }
@@ -263,7 +287,7 @@ svg { display: block; }
 .nutTim svg { width: 100%; height: 100%; }
 .nutTim.san { background: var(--hong); box-shadow: 0 5px 0 #D9577A, 0 10px 20px rgba(217,87,122,.3); animation: thoTho 1.6s ease-in-out infinite; }
 .nutTim:active { transform: translateY(4px); }
-.nutTim.lacTim { animation: lac .45s ease-in-out; }
+.nutTim.lacTim, #nutVaoBo.lacTim { animation: lac .45s ease-in-out; }
 @media (min-aspect-ratio: 13/10) {
   .luoiGiong { grid-template-columns: repeat(6, minmax(0, 1fr)); max-width: 1000px; }
 }
@@ -292,18 +316,33 @@ svg { display: block; }
       <button class="nut tron nutLoa" data-hanh-dong="loa" aria-label="Bật/tắt tiếng"></button>
       <button class="nut tron nutNghe" data-hanh-dong="nghe" aria-label="Nghe lại"></button>
       <button class="nut tron nutGiong" data-hanh-dong="giong" aria-label="Chọn giọng nói"><span class="ic"></span></button>
+      <button class="nut tron nutBoDang" data-hanh-dong="bo" aria-label="Đổi loại cờ"><span class="ic"></span><span class="doi" aria-hidden="true"></span></button>
       <div class="khoangTrong"></div>
       <button class="nut tron nutPhuHuynh" aria-label="Khu phụ huynh: giữ 2 giây">
         <svg class="vong" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/></svg>
         <span class="ic"></span>
       </button>
     </header>
-    <div id="chonBo" class="chonBo" role="group" aria-label="Chọn loại cờ"></div>
     <div id="banDo" class="banDo"></div>
     <div class="chanBanDo">
       <button id="nutChoi" class="nutChoi" aria-label="Chơi">
         <span class="icQuan"></span><span class="icChoi"></span>
       </button>
+    </div>
+  </section>
+
+  <!-- Giới thiệu và chọn loại cờ: cờ vua, cờ tướng, cờ vây -->
+  <section id="manBo" class="man" aria-label="Chọn loại cờ">
+    <header class="thanh">
+      <button class="nut tron" data-hanh-dong="veBo" aria-label="Về bản đồ" hidden></button>
+      <div class="khoangTrong"></div>
+      <button class="nut tron nutNghe" data-hanh-dong="nghe" aria-label="Nghe lại"></button>
+      <button class="nut tron nutLoa" data-hanh-dong="loa" aria-label="Bật/tắt tiếng"></button>
+    </header>
+    <h1 class="tieuDeBo">Bé muốn chơi cờ nào?</h1>
+    <div id="luoiBo" class="luoiBo"></div>
+    <div class="chanBanDo">
+      <button id="nutVaoBo" class="nutChoi" aria-label="Chơi loại cờ này"><span class="icQuan"></span><span class="icChoi"></span></button>
     </div>
   </section>
 
@@ -853,6 +892,27 @@ svg { display: block; }
       '<circle cx="31" cy="52" r="4.5" fill="#FF9AA2" opacity=".6"/><circle cx="69" cy="52" r="4.5" fill="#FF9AA2" opacity=".6"/></svg>';
   }
 
+  /* Hình minh hoạ từng loại cờ cho màn giới thiệu: bàn nhỏ 4 ô và vài quân. */
+  function dat(svg, x, y, s) { return svg.replace('<svg ', '<svg x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '" '); }
+  function hinhBanNho(id) {
+    var s = '<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">', i, j;
+    if (id === 'vua') {
+      s += '<rect x="4" y="4" width="112" height="112" rx="14" fill="#FFF1D0" stroke="#fff" stroke-width="4"/>';
+      for (i = 0; i < 4; i++) for (j = 0; j < 4; j++) if ((i + j) % 2) s += '<rect x="' + (8 + i * 26) + '" y="' + (8 + j * 26) + '" width="26" height="26" fill="#7FBF8E"/>';
+      return s + dat(hinhQuan('K', 'w'), 8, 30, 52) + dat(hinhQuan('N', 'b'), 60, 6, 52) + dat(hinhQuan('R', 'w'), 58, 60, 52) + '</svg>';
+    }
+    s += '<rect x="4" y="4" width="112" height="112" rx="14" fill="#F6DDA9" stroke="#fff" stroke-width="4"/>';
+    var net = ' stroke="#8A6A3A" stroke-width="2.4" stroke-linecap="round"';
+    if (id === 'tuong') {
+      s += '<rect x="6" y="51" width="108" height="18" fill="#8FD3F4"/>';
+      for (i = 0; i < 4; i++) s += '<line x1="' + (21 + i * 26) + '" y1="21" x2="' + (21 + i * 26) + '" y2="47"' + net + '/><line x1="' + (21 + i * 26) + '" y1="73" x2="' + (21 + i * 26) + '" y2="99"' + net + '/>';
+      [21, 47, 73, 99].forEach(function (y) { s += '<line x1="21" y1="' + y + '" x2="99" y2="' + y + '"' + net + '/>'; });
+      return s + dat(hinhQuan('TUONG', 'w'), 26, 64, 42) + dat(hinhQuan('PHAO', 'w'), 70, 52, 42) + dat(hinhQuan('XE', 'b'), 44, 4, 42) + '</svg>';
+    }
+    for (i = 0; i < 4; i++) s += '<line x1="' + (21 + i * 26) + '" y1="21" x2="' + (21 + i * 26) + '" y2="99"' + net + '/><line x1="21" y1="' + (21 + i * 26) + '" x2="99" y2="' + (21 + i * 26) + '"' + net + '/>';
+    return s + dat(hinhQuan('DEN'), 28, 28, 38) + dat(hinhQuan('TRANG'), 54, 28, 38) + dat(hinhQuan('DEN'), 54, 54, 38) + dat(hinhQuan('TRANG'), 28, 54, 38) + dat(hinhQuan('DEN'), 80, 28, 38) + '</svg>';
+  }
+
   var ICON = {
     nha: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24 L24 9 L40 24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 22 V39 H35 V22" fill="currentColor" opacity=".9"/><rect x="20" y="28" width="8" height="11" rx="2" fill="#fff"/></svg>',
     loa: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18 H16 L27 9 V39 L16 30 H8 Z" fill="currentColor"/><path d="M33 17 Q38 24 33 31 M37 12 Q46 24 37 36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>',
@@ -862,10 +922,11 @@ svg { display: block; }
     khoa: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="21" rx="5" fill="currentColor"/><path d="M16 21 V15 A8 8 0 0 1 32 15 V21" fill="none" stroke="currentColor" stroke-width="5"/></svg>',
     nguoiLon: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="14" r="6" fill="currentColor"/><path d="M8 42 V30 A10 10 0 0 1 28 30 V42 Z" fill="currentColor"/><circle cx="35" cy="24" r="4.5" fill="currentColor"/><path d="M28 42 V36 A7 7 0 0 1 42 36 V42 Z" fill="currentColor"/></svg>',
     tim: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42 C6 30 5 19 9 14 C13 9 20 10 24 16 C28 10 35 9 39 14 C43 19 42 30 24 42 Z" fill="currentColor"/></svg>',
+    doi: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 18 H36 M29 10 L37 18 L29 26 M38 32 H12 M19 24 L11 32 L19 40" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     tiep: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 24 H34 M26 14 L36 24 L26 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
 
-  root.Hinh = { quan: hinhQuan, sao: hinhSao, gau: hinhGau, ban: hinhBan, trang: hinhTrang, icon: ICON };
+  root.Hinh = { banNho: hinhBanNho, quan: hinhQuan, sao: hinhSao, gau: hinhGau, ban: hinhBan, trang: hinhTrang, icon: ICON };
 })(typeof self !== 'undefined' ? self : this);
 
 /* Gia sư thích ứng cho bé: mô hình thống kê rất nhỏ (hồi quy logistic trực tuyến, 16 trọng số).
@@ -1473,9 +1534,12 @@ svg { display: block; }
       ngoai: 'Các quân cùng màu đứng sát nhau (không tính chéo) là một nhóm, dùng chung chỗ thở. Phải lấp hết chỗ thở của cả nhóm mới bắt được.' }
   ];
   var BO = [
-    { id: 'vua', ten: 'Cờ vua', hinh: ['K', 'w'], tro: TRO_VUA },
-    { id: 'tuong', ten: 'Cờ tướng', hinh: ['TUONG', 'w'], tro: TRO_TUONG },
-    { id: 'vay', ten: 'Cờ vây', hinh: ['DEN', 'w'], tro: TRO_VAY }
+    { id: 'vua', ten: 'Cờ vua', hinh: ['K', 'w'], tro: TRO_VUA, mo: 'Bàn ô vuông, 6 loại quân. Mỗi bạn đi một kiểu.',
+      loi: 'Cờ vua! Có sáu bạn: Vua, Hậu, Xe, Tượng, Mã và Tốt. Các bạn đứng trong ô vuông, mỗi bạn đi một kiểu.' },
+    { id: 'tuong', ten: 'Cờ tướng', hinh: ['TUONG', 'w'], tro: TRO_TUONG, mo: 'Quân tròn có chữ, đứng trên đường kẻ. Có sông và cung.',
+      loi: 'Cờ tướng! Các bạn quân tròn có chữ, đứng ở chỗ hai đường gặp nhau. Ở giữa bàn có một con sông.' },
+    { id: 'vay', ten: 'Cờ vây', hinh: ['DEN', 'w'], tro: TRO_VAY, mo: 'Chỉ có quân đen và quân trắng. Đặt quân để vây nhau.',
+      loi: 'Cờ vây! Chỉ có quân đen và quân trắng. Mình đặt quân xuống để vây bạn.' }
   ];
   var TRO = TRO_VUA; // các trò của loại cờ đang chọn
   function layBo(id) { for (var i = 0; i < BO.length; i++) if (BO[i].id === id) return BO[i]; return BO[0]; }
@@ -1504,6 +1568,7 @@ svg { display: block; }
   function loiManHienTai() {
     if ($('#chucMung').classList.contains('hien')) return mot('chucMung', LOI.chucMung) + ' ' + mot('tiepTuc', LOI.tiepTuc);
     if (manHienTai === 'manGiong') return luu.giong.daChon ? 'Bé chạm vào bạn nào để nghe nhé! Bé thích bạn nào thì bấm trái tim.' : 'Mình chọn giọng nói nhé! Bé chạm vào từng bạn để nghe. Bé thích bạn nào thì bấm trái tim.';
+    if (manHienTai === 'manBo') return boTam ? layBo(boTam).loi + ' Bé thích thì bấm nút xanh nhé!' : 'Có ba loại cờ: cờ vua, cờ tướng và cờ vây. Bé chạm vào từng loại để nghe nhé! Thích loại nào thì bấm nút xanh.';
     if (manHienTai === 'manNghi') return 'Hôm nay chơi đủ rồi, mai chơi tiếp nhé! Bé chào bạn gấu nào.';
     if (manHienTai === 'manChoi' && g && g.loiNghe) return g.loiNghe;
     if (TRO.every(function (t) { return luu.xong[t.id]; })) return 'Bé giỏi lắm! Bé chạm vào bạn nào để chơi lại nhé!';
@@ -1533,11 +1598,13 @@ svg { display: block; }
   }
 
   function veIcon() {
-    $$('[data-hanh-dong="ve"], [data-hanh-dong="veGiong"]').forEach(function (b) { b.innerHTML = H.icon.nha; });
+    $$('[data-hanh-dong="ve"], [data-hanh-dong="veGiong"], [data-hanh-dong="veBo"]').forEach(function (b) { b.innerHTML = H.icon.nha; });
     $$('.nutPhuHuynh .ic').forEach(function (b) { b.innerHTML = H.icon.nguoiLon; });
     $$('.nutNghe').forEach(function (b) { b.innerHTML = H.icon.tai; });
     capNhatNutGiong();
     $('#nutChoi .icChoi').innerHTML = H.icon.choi;
+    $('#nutVaoBo .icChoi').innerHTML = H.icon.choi;
+    $('.nutBoDang .doi').innerHTML = H.icon.doi;
     $('#chucMung .nutTiep').innerHTML = H.icon.tiep;
     $('.trangNghi').innerHTML = H.trang();
     $('.gauNghi').innerHTML = H.gau(true);
@@ -1565,20 +1632,50 @@ svg { display: block; }
     }
     return d;
   }
-  function veChonBo() {
-    $('#chonBo').innerHTML = BO.map(function (b) {
-      return '<button class="nutBo' + (b.id === luu.bo ? ' chon' : '') + '" data-bo="' + b.id + '" aria-label="' + b.ten + '" aria-pressed="' + (b.id === luu.bo) + '">' + H.quan(b.hinh[0], b.hinh[1]) + '</button>';
+  /* ===================== Giới thiệu và chọn loại cờ ===================== */
+  var boTam = null; // loại cờ bé đang chạm xem (chưa vào chơi)
+  function soXongBo(b) { return b.tro.filter(function (t) { return luu.xong[t.id]; }).length; }
+  function veManBo() {
+    $('#luoiBo').innerHTML = BO.map(function (b) {
+      var xong = soXongBo(b);
+      return '<button class="theBo' + (b.id === boTam ? ' chon' : '') + '" data-bo="' + b.id + '" aria-pressed="' + (b.id === boTam) + '">' +
+        '<span class="minhHoa">' + H.banNho(b.id) + '</span>' +
+        '<span class="chuBo"><b>' + b.ten + '</b><small>' + b.mo + '</small>' +
+        '<span class="saoBo' + (xong ? ' co' : '') + '"><i>' + H.sao(false) + '</i>' + xong + '/' + b.tro.length + ' trò</span></span>' +
+        (luu.daGioiThieu && b.id === luu.bo ? '<span class="dangChoi">Đang chơi</span>' : '') + '</button>';
     }).join('');
+    var nut = $('#nutVaoBo'); nut.classList.toggle('chuaChon', !boTam);
+    nut.querySelector('.icQuan').innerHTML = boTam ? H.quan(layBo(boTam).hinh[0], layBo(boTam).hinh[1]) : '';
+    $('#manBo [data-hanh-dong="veBo"]').hidden = !luu.daGioiThieu;
   }
-  $('#chonBo').addEventListener('click', function (e) {
-    var b = e.target.closest('.nutBo'); if (!b) return;
-    var bo = layBo(b.getAttribute('data-bo'));
+  function moManBo() {
+    dungGame(); im(); an('#chucMung');
+    boTam = luu.daGioiThieu ? luu.bo : null;
+    moMan('manBo'); veManBo();
+    noi(boTam ? 'Bé muốn chơi cờ nào? Bé chạm vào từng loại để nghe nhé!' : loiManHienTai());
+  }
+  function vaoBo(id) {
+    datBo(id); luu.daGioiThieu = true; ghiLuu();
+    vaoBanDo(layBo(id).ten + '! ' + (function () { moMan('manBanDo'); return loiManHienTai(); })());
+  }
+  $('#luoiBo').addEventListener('click', function (e) {
+    var the = e.target.closest('.theBo'); if (!the) return;
+    var id = the.getAttribute('data-bo');
     AM.cham();
-    if (bo.id !== luu.bo) { datBo(bo.id); ghiLuu(); veBanDo(); }
-    noi(bo.ten + '! ' + loiManHienTai());
+    boTam = id; veManBo();
+    var moiThe = $('#luoiBo .theBo[data-bo="' + id + '"] .minhHoa'); if (moiThe) moiThe.classList.add('nhun');
+    noi(layBo(id).loi); noi('Bé thích thì bấm nút xanh nhé!', 'tiep');
+  });
+  $('#nutVaoBo').addEventListener('click', function () {
+    if (!boTam) {
+      var n = $('#nutVaoBo'); n.classList.remove('lacTim'); void n.offsetWidth; n.classList.add('lacTim');
+      $$('#luoiBo .minhHoa').forEach(function (m) { m.classList.remove('nhun'); void m.offsetWidth; m.classList.add('nhun'); });
+      noi('Bé chạm vào một loại cờ trước nhé!'); return;
+    }
+    vaoBo(boTam);
   });
   function veBanDo() {
-    veChonBo();
+    $('.nutBoDang .ic').innerHTML = H.quan(layBo(luu.bo).hinh[0], layBo(luu.bo).hinh[1]);
     var hop = $('#banDo');
     var W = hop.clientWidth, Hh = hop.clientHeight;
     if (!W || !Hh) return;
@@ -2215,6 +2312,7 @@ svg { display: block; }
   }
   function quayVeTuGiong(vuaChon) {
     if (hetGio()) { moMan('manNghi'); noi(loiManHienTai(), vuaChon ? 'tiep' : 'ngat'); }
+    else if (!luu.daGioiThieu) { moMan('manBo'); boTam = null; veManBo(); noi(loiManHienTai(), vuaChon ? 'tiep' : 'ngat'); } // lần đầu: giới thiệu ba loại cờ
     else vaoBanDo(undefined, vuaChon ? 'tiep' : 'ngat');
   }
   $('#luoiGiong').addEventListener('click', function (e) {
@@ -2256,6 +2354,10 @@ svg { display: block; }
       noi(loiManHienTai());
     } else if (hd === 'giong') {
       moManGiong();
+    } else if (hd === 'bo') {
+      moManBo();
+    } else if (hd === 'veBo') {
+      vaoBanDo();
     } else if (hd === 'veGiong') {
       quayVeTuGiong(false);
     } else if (hd === 'dongPH') {
@@ -2399,7 +2501,7 @@ svg { display: block; }
       html += '</ul>';
     });
     TRO = troDang;
-    html += '</div>';
+    html += '<div class="hangNut"><button class="nutChu phu" data-ph="moBo">Xem giới thiệu và đổi loại cờ</button></div></div>';
 
     html += '<div class="phMuc"><h2>Bé gọi các bạn là gì</h2><p>Nhập đúng chữ bé tự gọi (ví dụ "con ngựa"). App sẽ dùng chữ của bé khi hỏi và khen. Để trống thì dùng tên mặc định. Khi bé quen rồi, xoá đi để bé học tên thật.</p><div class="luoiTen">';
     ['K', 'Q', 'R', 'B', 'N', 'P'].forEach(function (t) {
@@ -2436,7 +2538,7 @@ svg { display: block; }
       '<button class="nutChu nguy" data-ph="xoa">Xoá tiến độ…</button></div></div>';
 
     html += '<div class="phMuc"><h2>Giới thiệu</h2>' +
-      '<p>"Cờ cho bé" là <b>bản demo do AI dựng</b>, gồm các trò nhỏ giúp bé làm quen quân cờ và cách đi của từng quân trong <b>cờ vua, cờ tướng và cờ vây</b> (chọn loại cờ bằng ba nút hình ở đầu bản đồ).</p><ul>' +
+      '<p>"Cờ cho bé" là <b>bản demo do AI dựng</b>, gồm các trò nhỏ giúp bé làm quen quân cờ và cách đi của từng quân trong <b>cờ vua, cờ tướng và cờ vây</b> (đổi loại cờ bằng nút hình quân cờ có hai mũi tên ở đầu bản đồ).</p><ul>' +
       '<li><b>Chưa thử với trẻ thật.</b> Chưa có chuyên gia giáo dục mầm non rà soát nội dung.</li>' +
       '<li>Khuyến nghị bố mẹ <b>ngồi cùng con</b> khi chơi và <b>giới hạn thời gian màn hình</b> (mặc định 10 phút/ngày).</li>' +
       '<li>Không quảng cáo, không mua hàng, không kết nối mạng, không thu thập dữ liệu. Tiến độ chỉ lưu trên máy này.</li>' +
@@ -2465,6 +2567,7 @@ svg { display: block; }
       return;
     }
     if (k === 'moGiong') { $('#phuHuynh').hidden = true; moManGiong(); return; }
+    if (k === 'moBo') { $('#phuHuynh').hidden = true; moManBo(); return; }
     if (k === 'thuGiong') { noi(G.layBan(luu.giong.ban).mau); return; }
     if (k === 'toc') { luu.giong = G.datTocDo(luu.giong, b.getAttribute('data-v')); ghiLuu(); veNoiDungPH(); noi('Bé nghe mình nói thế này nhé!'); return; }
     if (k === 'dungBan') { luu.giong = G.datBan(luu.giong, b.getAttribute('data-v')); capNhatNutGiong(); ghiLuu(); veNoiDungPH(); return; }
@@ -2506,6 +2609,7 @@ svg { display: block; }
   veBanDo();
   if (hetGio()) { moMan('manNghi'); setTimeout(function () { noi(loiManHienTai()); }, 400); }
   else if (!luu.giong.daChon) moManGiong();
+  else if (!luu.daGioiThieu) moManBo();
   else setTimeout(function () { noi(loiManHienTai()); }, 400);
   window.__coChoBe = {
     luu: function () { return JSON.parse(JSON.stringify(luu)); },
